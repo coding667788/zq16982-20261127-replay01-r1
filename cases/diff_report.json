@@ -1,0 +1,1821 @@
+{
+  "schema": "policyshard.diff.v1",
+  "case_id": "synthetic-diff-001",
+  "version_domain": [
+    1,
+    1000000000000
+  ],
+  "alphabet": [
+    "a",
+    "b",
+    "data",
+    "deep",
+    "literal",
+    "logs",
+    "q",
+    "rule",
+    "x"
+  ],
+  "default_marker": "DEFAULT_DENY",
+  "default_decision": "deny",
+  "fixed_default_flag": "DEFAULT_DENY",
+  "priority_order": "lower_number_first",
+  "summary": {
+    "group_count": 4,
+    "nonempty_group_count": 2,
+    "interval_count": 4,
+    "more_allow": 2,
+    "less_allow": 2
+  },
+  "intervals": [
+    {
+      "action": "read",
+      "process_category": "interactive",
+      "diff_type": "more_allow",
+      "type": "more_allow",
+      "label_zh": "多允许",
+      "version_range": [
+        1,
+        1000000000000
+      ],
+      "start_version": 1,
+      "end_version": 1000000000000,
+      "min_version": 1,
+      "max_version": 1000000000000,
+      "evidence": {
+        "version": 1,
+        "minimum_version": 1,
+        "depth": 4,
+        "segment_count": 4,
+        "segments": [
+          "a",
+          "a",
+          "a",
+          "a"
+        ],
+        "resource": "a/a/a/a",
+        "relative_resource": "a/a/a/a",
+        "canonical_resource": "/a/a/a/a",
+        "resource_key": "a/a/a/a",
+        "is_root": false,
+        "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+        "default_marker": "DEFAULT_DENY",
+        "baseline": {
+          "rule_id": "DEFAULT_DENY",
+          "is_default": true,
+          "decision": "deny"
+        },
+        "candidate": {
+          "rule_id": "C-MORE-GLOB",
+          "is_default": false,
+          "decision": "allow"
+        },
+        "baseline_rule_id": "DEFAULT_DENY",
+        "baseline_matched_rule_id": "DEFAULT_DENY",
+        "baseline_is_default": true,
+        "baseline_decision": "deny",
+        "candidate_rule_id": "C-MORE-GLOB",
+        "candidate_matched_rule_id": "C-MORE-GLOB",
+        "candidate_is_default": false,
+        "candidate_decision": "allow"
+      },
+      "causal_intervals": [
+        {
+          "version_range": [
+            1,
+            500000
+          ],
+          "start_version": 1,
+          "end_version": 500000,
+          "baseline_rule_id": "DEFAULT_DENY",
+          "candidate_rule_id": "C-MORE-GLOB",
+          "evidence": {
+            "version": 1,
+            "minimum_version": 1,
+            "depth": 4,
+            "segment_count": 4,
+            "segments": [
+              "a",
+              "a",
+              "a",
+              "a"
+            ],
+            "resource": "a/a/a/a",
+            "relative_resource": "a/a/a/a",
+            "canonical_resource": "/a/a/a/a",
+            "resource_key": "a/a/a/a",
+            "is_root": false,
+            "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+            "default_marker": "DEFAULT_DENY",
+            "baseline": {
+              "rule_id": "DEFAULT_DENY",
+              "is_default": true,
+              "decision": "deny"
+            },
+            "candidate": {
+              "rule_id": "C-MORE-GLOB",
+              "is_default": false,
+              "decision": "allow"
+            },
+            "baseline_rule_id": "DEFAULT_DENY",
+            "baseline_matched_rule_id": "DEFAULT_DENY",
+            "baseline_is_default": true,
+            "baseline_decision": "deny",
+            "candidate_rule_id": "C-MORE-GLOB",
+            "candidate_matched_rule_id": "C-MORE-GLOB",
+            "candidate_is_default": false,
+            "candidate_decision": "allow"
+          }
+        },
+        {
+          "version_range": [
+            500001,
+            1000000000000
+          ],
+          "start_version": 500001,
+          "end_version": 1000000000000,
+          "baseline_rule_id": "DEFAULT_DENY",
+          "candidate_rule_id": "C-MORE-Q-GLOB",
+          "evidence": {
+            "version": 500001,
+            "minimum_version": 500001,
+            "depth": 4,
+            "segment_count": 4,
+            "segments": [
+              "q",
+              "a",
+              "a",
+              "a"
+            ],
+            "resource": "q/a/a/a",
+            "relative_resource": "q/a/a/a",
+            "canonical_resource": "/q/a/a/a",
+            "resource_key": "q/a/a/a",
+            "is_root": false,
+            "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+            "default_marker": "DEFAULT_DENY",
+            "baseline": {
+              "rule_id": "DEFAULT_DENY",
+              "is_default": true,
+              "decision": "deny"
+            },
+            "candidate": {
+              "rule_id": "C-MORE-Q-GLOB",
+              "is_default": false,
+              "decision": "allow"
+            },
+            "baseline_rule_id": "DEFAULT_DENY",
+            "baseline_matched_rule_id": "DEFAULT_DENY",
+            "baseline_is_default": true,
+            "baseline_decision": "deny",
+            "candidate_rule_id": "C-MORE-Q-GLOB",
+            "candidate_matched_rule_id": "C-MORE-Q-GLOB",
+            "candidate_is_default": false,
+            "candidate_decision": "allow"
+          }
+        }
+      ],
+      "baseline_rule_id": "DEFAULT_DENY",
+      "candidate_rule_id": "C-MORE-GLOB",
+      "baseline_is_default": true,
+      "candidate_is_default": false,
+      "baseline_decision": "deny",
+      "candidate_decision": "allow",
+      "resource": "a/a/a/a",
+      "relative_resource": "a/a/a/a",
+      "canonical_resource": "/a/a/a/a",
+      "segments": [
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "depth": 4
+    },
+    {
+      "action": "read",
+      "process_category": "interactive",
+      "diff_type": "less_allow",
+      "type": "less_allow",
+      "label_zh": "少允许",
+      "version_range": [
+        10,
+        20
+      ],
+      "start_version": 10,
+      "end_version": 20,
+      "min_version": 10,
+      "max_version": 20,
+      "evidence": {
+        "version": 10,
+        "minimum_version": 10,
+        "depth": 4,
+        "segment_count": 4,
+        "segments": [
+          "b",
+          "a",
+          "a",
+          "a"
+        ],
+        "resource": "b/a/a/a",
+        "relative_resource": "b/a/a/a",
+        "canonical_resource": "/b/a/a/a",
+        "resource_key": "b/a/a/a",
+        "is_root": false,
+        "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+        "default_marker": "DEFAULT_DENY",
+        "baseline": {
+          "rule_id": "B-LESS-GLOB",
+          "is_default": false,
+          "decision": "allow"
+        },
+        "candidate": {
+          "rule_id": "C-LESS-DENY",
+          "is_default": false,
+          "decision": "deny"
+        },
+        "baseline_rule_id": "B-LESS-GLOB",
+        "baseline_matched_rule_id": "B-LESS-GLOB",
+        "baseline_is_default": false,
+        "baseline_decision": "allow",
+        "candidate_rule_id": "C-LESS-DENY",
+        "candidate_matched_rule_id": "C-LESS-DENY",
+        "candidate_is_default": false,
+        "candidate_decision": "deny"
+      },
+      "causal_intervals": [
+        {
+          "version_range": [
+            10,
+            20
+          ],
+          "start_version": 10,
+          "end_version": 20,
+          "baseline_rule_id": "B-LESS-GLOB",
+          "candidate_rule_id": "C-LESS-DENY",
+          "evidence": {
+            "version": 10,
+            "minimum_version": 10,
+            "depth": 4,
+            "segment_count": 4,
+            "segments": [
+              "b",
+              "a",
+              "a",
+              "a"
+            ],
+            "resource": "b/a/a/a",
+            "relative_resource": "b/a/a/a",
+            "canonical_resource": "/b/a/a/a",
+            "resource_key": "b/a/a/a",
+            "is_root": false,
+            "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+            "default_marker": "DEFAULT_DENY",
+            "baseline": {
+              "rule_id": "B-LESS-GLOB",
+              "is_default": false,
+              "decision": "allow"
+            },
+            "candidate": {
+              "rule_id": "C-LESS-DENY",
+              "is_default": false,
+              "decision": "deny"
+            },
+            "baseline_rule_id": "B-LESS-GLOB",
+            "baseline_matched_rule_id": "B-LESS-GLOB",
+            "baseline_is_default": false,
+            "baseline_decision": "allow",
+            "candidate_rule_id": "C-LESS-DENY",
+            "candidate_matched_rule_id": "C-LESS-DENY",
+            "candidate_is_default": false,
+            "candidate_decision": "deny"
+          }
+        }
+      ],
+      "baseline_rule_id": "B-LESS-GLOB",
+      "candidate_rule_id": "C-LESS-DENY",
+      "baseline_is_default": false,
+      "candidate_is_default": false,
+      "baseline_decision": "allow",
+      "candidate_decision": "deny",
+      "resource": "b/a/a/a",
+      "relative_resource": "b/a/a/a",
+      "canonical_resource": "/b/a/a/a",
+      "segments": [
+        "b",
+        "a",
+        "a",
+        "a"
+      ],
+      "depth": 4
+    },
+    {
+      "action": "write",
+      "process_category": "service",
+      "diff_type": "less_allow",
+      "type": "less_allow",
+      "label_zh": "少允许",
+      "version_range": [
+        3,
+        9
+      ],
+      "start_version": 3,
+      "end_version": 9,
+      "min_version": 3,
+      "max_version": 9,
+      "evidence": {
+        "version": 3,
+        "minimum_version": 3,
+        "depth": 1,
+        "segment_count": 1,
+        "segments": [
+          "logs"
+        ],
+        "resource": "logs",
+        "relative_resource": "logs",
+        "canonical_resource": "/logs",
+        "resource_key": "logs",
+        "is_root": false,
+        "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+        "default_marker": "DEFAULT_DENY",
+        "baseline": {
+          "rule_id": "B-WRITE-LOGS",
+          "is_default": false,
+          "decision": "allow"
+        },
+        "candidate": {
+          "rule_id": "DEFAULT_DENY",
+          "is_default": true,
+          "decision": "deny"
+        },
+        "baseline_rule_id": "B-WRITE-LOGS",
+        "baseline_matched_rule_id": "B-WRITE-LOGS",
+        "baseline_is_default": false,
+        "baseline_decision": "allow",
+        "candidate_rule_id": "DEFAULT_DENY",
+        "candidate_matched_rule_id": "DEFAULT_DENY",
+        "candidate_is_default": true,
+        "candidate_decision": "deny"
+      },
+      "causal_intervals": [
+        {
+          "version_range": [
+            3,
+            9
+          ],
+          "start_version": 3,
+          "end_version": 9,
+          "baseline_rule_id": "B-WRITE-LOGS",
+          "candidate_rule_id": "DEFAULT_DENY",
+          "evidence": {
+            "version": 3,
+            "minimum_version": 3,
+            "depth": 1,
+            "segment_count": 1,
+            "segments": [
+              "logs"
+            ],
+            "resource": "logs",
+            "relative_resource": "logs",
+            "canonical_resource": "/logs",
+            "resource_key": "logs",
+            "is_root": false,
+            "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+            "default_marker": "DEFAULT_DENY",
+            "baseline": {
+              "rule_id": "B-WRITE-LOGS",
+              "is_default": false,
+              "decision": "allow"
+            },
+            "candidate": {
+              "rule_id": "DEFAULT_DENY",
+              "is_default": true,
+              "decision": "deny"
+            },
+            "baseline_rule_id": "B-WRITE-LOGS",
+            "baseline_matched_rule_id": "B-WRITE-LOGS",
+            "baseline_is_default": false,
+            "baseline_decision": "allow",
+            "candidate_rule_id": "DEFAULT_DENY",
+            "candidate_matched_rule_id": "DEFAULT_DENY",
+            "candidate_is_default": true,
+            "candidate_decision": "deny"
+          }
+        }
+      ],
+      "baseline_rule_id": "B-WRITE-LOGS",
+      "candidate_rule_id": "DEFAULT_DENY",
+      "baseline_is_default": false,
+      "candidate_is_default": true,
+      "baseline_decision": "allow",
+      "candidate_decision": "deny",
+      "resource": "logs",
+      "relative_resource": "logs",
+      "canonical_resource": "/logs",
+      "segments": [
+        "logs"
+      ],
+      "depth": 1
+    },
+    {
+      "action": "write",
+      "process_category": "service",
+      "diff_type": "more_allow",
+      "type": "more_allow",
+      "label_zh": "多允许",
+      "version_range": [
+        5,
+        8
+      ],
+      "start_version": 5,
+      "end_version": 8,
+      "min_version": 5,
+      "max_version": 8,
+      "evidence": {
+        "version": 5,
+        "minimum_version": 5,
+        "depth": 1,
+        "segment_count": 1,
+        "segments": [
+          "data"
+        ],
+        "resource": "data",
+        "relative_resource": "data",
+        "canonical_resource": "/data",
+        "resource_key": "data",
+        "is_root": false,
+        "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+        "default_marker": "DEFAULT_DENY",
+        "baseline": {
+          "rule_id": "DEFAULT_DENY",
+          "is_default": true,
+          "decision": "deny"
+        },
+        "candidate": {
+          "rule_id": "C-WRITE-DATA",
+          "is_default": false,
+          "decision": "allow"
+        },
+        "baseline_rule_id": "DEFAULT_DENY",
+        "baseline_matched_rule_id": "DEFAULT_DENY",
+        "baseline_is_default": true,
+        "baseline_decision": "deny",
+        "candidate_rule_id": "C-WRITE-DATA",
+        "candidate_matched_rule_id": "C-WRITE-DATA",
+        "candidate_is_default": false,
+        "candidate_decision": "allow"
+      },
+      "causal_intervals": [
+        {
+          "version_range": [
+            5,
+            8
+          ],
+          "start_version": 5,
+          "end_version": 8,
+          "baseline_rule_id": "DEFAULT_DENY",
+          "candidate_rule_id": "C-WRITE-DATA",
+          "evidence": {
+            "version": 5,
+            "minimum_version": 5,
+            "depth": 1,
+            "segment_count": 1,
+            "segments": [
+              "data"
+            ],
+            "resource": "data",
+            "relative_resource": "data",
+            "canonical_resource": "/data",
+            "resource_key": "data",
+            "is_root": false,
+            "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+            "default_marker": "DEFAULT_DENY",
+            "baseline": {
+              "rule_id": "DEFAULT_DENY",
+              "is_default": true,
+              "decision": "deny"
+            },
+            "candidate": {
+              "rule_id": "C-WRITE-DATA",
+              "is_default": false,
+              "decision": "allow"
+            },
+            "baseline_rule_id": "DEFAULT_DENY",
+            "baseline_matched_rule_id": "DEFAULT_DENY",
+            "baseline_is_default": true,
+            "baseline_decision": "deny",
+            "candidate_rule_id": "C-WRITE-DATA",
+            "candidate_matched_rule_id": "C-WRITE-DATA",
+            "candidate_is_default": false,
+            "candidate_decision": "allow"
+          }
+        }
+      ],
+      "baseline_rule_id": "DEFAULT_DENY",
+      "candidate_rule_id": "C-WRITE-DATA",
+      "baseline_is_default": true,
+      "candidate_is_default": false,
+      "baseline_decision": "deny",
+      "candidate_decision": "allow",
+      "resource": "data",
+      "relative_resource": "data",
+      "canonical_resource": "/data",
+      "segments": [
+        "data"
+      ],
+      "depth": 1
+    }
+  ],
+  "findings": [
+    {
+      "action": "read",
+      "process_category": "interactive",
+      "diff_type": "more_allow",
+      "type": "more_allow",
+      "label_zh": "多允许",
+      "version_range": [
+        1,
+        1000000000000
+      ],
+      "start_version": 1,
+      "end_version": 1000000000000,
+      "min_version": 1,
+      "max_version": 1000000000000,
+      "evidence": {
+        "version": 1,
+        "minimum_version": 1,
+        "depth": 4,
+        "segment_count": 4,
+        "segments": [
+          "a",
+          "a",
+          "a",
+          "a"
+        ],
+        "resource": "a/a/a/a",
+        "relative_resource": "a/a/a/a",
+        "canonical_resource": "/a/a/a/a",
+        "resource_key": "a/a/a/a",
+        "is_root": false,
+        "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+        "default_marker": "DEFAULT_DENY",
+        "baseline": {
+          "rule_id": "DEFAULT_DENY",
+          "is_default": true,
+          "decision": "deny"
+        },
+        "candidate": {
+          "rule_id": "C-MORE-GLOB",
+          "is_default": false,
+          "decision": "allow"
+        },
+        "baseline_rule_id": "DEFAULT_DENY",
+        "baseline_matched_rule_id": "DEFAULT_DENY",
+        "baseline_is_default": true,
+        "baseline_decision": "deny",
+        "candidate_rule_id": "C-MORE-GLOB",
+        "candidate_matched_rule_id": "C-MORE-GLOB",
+        "candidate_is_default": false,
+        "candidate_decision": "allow"
+      },
+      "causal_intervals": [
+        {
+          "version_range": [
+            1,
+            500000
+          ],
+          "start_version": 1,
+          "end_version": 500000,
+          "baseline_rule_id": "DEFAULT_DENY",
+          "candidate_rule_id": "C-MORE-GLOB",
+          "evidence": {
+            "version": 1,
+            "minimum_version": 1,
+            "depth": 4,
+            "segment_count": 4,
+            "segments": [
+              "a",
+              "a",
+              "a",
+              "a"
+            ],
+            "resource": "a/a/a/a",
+            "relative_resource": "a/a/a/a",
+            "canonical_resource": "/a/a/a/a",
+            "resource_key": "a/a/a/a",
+            "is_root": false,
+            "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+            "default_marker": "DEFAULT_DENY",
+            "baseline": {
+              "rule_id": "DEFAULT_DENY",
+              "is_default": true,
+              "decision": "deny"
+            },
+            "candidate": {
+              "rule_id": "C-MORE-GLOB",
+              "is_default": false,
+              "decision": "allow"
+            },
+            "baseline_rule_id": "DEFAULT_DENY",
+            "baseline_matched_rule_id": "DEFAULT_DENY",
+            "baseline_is_default": true,
+            "baseline_decision": "deny",
+            "candidate_rule_id": "C-MORE-GLOB",
+            "candidate_matched_rule_id": "C-MORE-GLOB",
+            "candidate_is_default": false,
+            "candidate_decision": "allow"
+          }
+        },
+        {
+          "version_range": [
+            500001,
+            1000000000000
+          ],
+          "start_version": 500001,
+          "end_version": 1000000000000,
+          "baseline_rule_id": "DEFAULT_DENY",
+          "candidate_rule_id": "C-MORE-Q-GLOB",
+          "evidence": {
+            "version": 500001,
+            "minimum_version": 500001,
+            "depth": 4,
+            "segment_count": 4,
+            "segments": [
+              "q",
+              "a",
+              "a",
+              "a"
+            ],
+            "resource": "q/a/a/a",
+            "relative_resource": "q/a/a/a",
+            "canonical_resource": "/q/a/a/a",
+            "resource_key": "q/a/a/a",
+            "is_root": false,
+            "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+            "default_marker": "DEFAULT_DENY",
+            "baseline": {
+              "rule_id": "DEFAULT_DENY",
+              "is_default": true,
+              "decision": "deny"
+            },
+            "candidate": {
+              "rule_id": "C-MORE-Q-GLOB",
+              "is_default": false,
+              "decision": "allow"
+            },
+            "baseline_rule_id": "DEFAULT_DENY",
+            "baseline_matched_rule_id": "DEFAULT_DENY",
+            "baseline_is_default": true,
+            "baseline_decision": "deny",
+            "candidate_rule_id": "C-MORE-Q-GLOB",
+            "candidate_matched_rule_id": "C-MORE-Q-GLOB",
+            "candidate_is_default": false,
+            "candidate_decision": "allow"
+          }
+        }
+      ],
+      "baseline_rule_id": "DEFAULT_DENY",
+      "candidate_rule_id": "C-MORE-GLOB",
+      "baseline_is_default": true,
+      "candidate_is_default": false,
+      "baseline_decision": "deny",
+      "candidate_decision": "allow",
+      "resource": "a/a/a/a",
+      "relative_resource": "a/a/a/a",
+      "canonical_resource": "/a/a/a/a",
+      "segments": [
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "depth": 4
+    },
+    {
+      "action": "read",
+      "process_category": "interactive",
+      "diff_type": "less_allow",
+      "type": "less_allow",
+      "label_zh": "少允许",
+      "version_range": [
+        10,
+        20
+      ],
+      "start_version": 10,
+      "end_version": 20,
+      "min_version": 10,
+      "max_version": 20,
+      "evidence": {
+        "version": 10,
+        "minimum_version": 10,
+        "depth": 4,
+        "segment_count": 4,
+        "segments": [
+          "b",
+          "a",
+          "a",
+          "a"
+        ],
+        "resource": "b/a/a/a",
+        "relative_resource": "b/a/a/a",
+        "canonical_resource": "/b/a/a/a",
+        "resource_key": "b/a/a/a",
+        "is_root": false,
+        "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+        "default_marker": "DEFAULT_DENY",
+        "baseline": {
+          "rule_id": "B-LESS-GLOB",
+          "is_default": false,
+          "decision": "allow"
+        },
+        "candidate": {
+          "rule_id": "C-LESS-DENY",
+          "is_default": false,
+          "decision": "deny"
+        },
+        "baseline_rule_id": "B-LESS-GLOB",
+        "baseline_matched_rule_id": "B-LESS-GLOB",
+        "baseline_is_default": false,
+        "baseline_decision": "allow",
+        "candidate_rule_id": "C-LESS-DENY",
+        "candidate_matched_rule_id": "C-LESS-DENY",
+        "candidate_is_default": false,
+        "candidate_decision": "deny"
+      },
+      "causal_intervals": [
+        {
+          "version_range": [
+            10,
+            20
+          ],
+          "start_version": 10,
+          "end_version": 20,
+          "baseline_rule_id": "B-LESS-GLOB",
+          "candidate_rule_id": "C-LESS-DENY",
+          "evidence": {
+            "version": 10,
+            "minimum_version": 10,
+            "depth": 4,
+            "segment_count": 4,
+            "segments": [
+              "b",
+              "a",
+              "a",
+              "a"
+            ],
+            "resource": "b/a/a/a",
+            "relative_resource": "b/a/a/a",
+            "canonical_resource": "/b/a/a/a",
+            "resource_key": "b/a/a/a",
+            "is_root": false,
+            "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+            "default_marker": "DEFAULT_DENY",
+            "baseline": {
+              "rule_id": "B-LESS-GLOB",
+              "is_default": false,
+              "decision": "allow"
+            },
+            "candidate": {
+              "rule_id": "C-LESS-DENY",
+              "is_default": false,
+              "decision": "deny"
+            },
+            "baseline_rule_id": "B-LESS-GLOB",
+            "baseline_matched_rule_id": "B-LESS-GLOB",
+            "baseline_is_default": false,
+            "baseline_decision": "allow",
+            "candidate_rule_id": "C-LESS-DENY",
+            "candidate_matched_rule_id": "C-LESS-DENY",
+            "candidate_is_default": false,
+            "candidate_decision": "deny"
+          }
+        }
+      ],
+      "baseline_rule_id": "B-LESS-GLOB",
+      "candidate_rule_id": "C-LESS-DENY",
+      "baseline_is_default": false,
+      "candidate_is_default": false,
+      "baseline_decision": "allow",
+      "candidate_decision": "deny",
+      "resource": "b/a/a/a",
+      "relative_resource": "b/a/a/a",
+      "canonical_resource": "/b/a/a/a",
+      "segments": [
+        "b",
+        "a",
+        "a",
+        "a"
+      ],
+      "depth": 4
+    },
+    {
+      "action": "write",
+      "process_category": "service",
+      "diff_type": "less_allow",
+      "type": "less_allow",
+      "label_zh": "少允许",
+      "version_range": [
+        3,
+        9
+      ],
+      "start_version": 3,
+      "end_version": 9,
+      "min_version": 3,
+      "max_version": 9,
+      "evidence": {
+        "version": 3,
+        "minimum_version": 3,
+        "depth": 1,
+        "segment_count": 1,
+        "segments": [
+          "logs"
+        ],
+        "resource": "logs",
+        "relative_resource": "logs",
+        "canonical_resource": "/logs",
+        "resource_key": "logs",
+        "is_root": false,
+        "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+        "default_marker": "DEFAULT_DENY",
+        "baseline": {
+          "rule_id": "B-WRITE-LOGS",
+          "is_default": false,
+          "decision": "allow"
+        },
+        "candidate": {
+          "rule_id": "DEFAULT_DENY",
+          "is_default": true,
+          "decision": "deny"
+        },
+        "baseline_rule_id": "B-WRITE-LOGS",
+        "baseline_matched_rule_id": "B-WRITE-LOGS",
+        "baseline_is_default": false,
+        "baseline_decision": "allow",
+        "candidate_rule_id": "DEFAULT_DENY",
+        "candidate_matched_rule_id": "DEFAULT_DENY",
+        "candidate_is_default": true,
+        "candidate_decision": "deny"
+      },
+      "causal_intervals": [
+        {
+          "version_range": [
+            3,
+            9
+          ],
+          "start_version": 3,
+          "end_version": 9,
+          "baseline_rule_id": "B-WRITE-LOGS",
+          "candidate_rule_id": "DEFAULT_DENY",
+          "evidence": {
+            "version": 3,
+            "minimum_version": 3,
+            "depth": 1,
+            "segment_count": 1,
+            "segments": [
+              "logs"
+            ],
+            "resource": "logs",
+            "relative_resource": "logs",
+            "canonical_resource": "/logs",
+            "resource_key": "logs",
+            "is_root": false,
+            "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+            "default_marker": "DEFAULT_DENY",
+            "baseline": {
+              "rule_id": "B-WRITE-LOGS",
+              "is_default": false,
+              "decision": "allow"
+            },
+            "candidate": {
+              "rule_id": "DEFAULT_DENY",
+              "is_default": true,
+              "decision": "deny"
+            },
+            "baseline_rule_id": "B-WRITE-LOGS",
+            "baseline_matched_rule_id": "B-WRITE-LOGS",
+            "baseline_is_default": false,
+            "baseline_decision": "allow",
+            "candidate_rule_id": "DEFAULT_DENY",
+            "candidate_matched_rule_id": "DEFAULT_DENY",
+            "candidate_is_default": true,
+            "candidate_decision": "deny"
+          }
+        }
+      ],
+      "baseline_rule_id": "B-WRITE-LOGS",
+      "candidate_rule_id": "DEFAULT_DENY",
+      "baseline_is_default": false,
+      "candidate_is_default": true,
+      "baseline_decision": "allow",
+      "candidate_decision": "deny",
+      "resource": "logs",
+      "relative_resource": "logs",
+      "canonical_resource": "/logs",
+      "segments": [
+        "logs"
+      ],
+      "depth": 1
+    },
+    {
+      "action": "write",
+      "process_category": "service",
+      "diff_type": "more_allow",
+      "type": "more_allow",
+      "label_zh": "多允许",
+      "version_range": [
+        5,
+        8
+      ],
+      "start_version": 5,
+      "end_version": 8,
+      "min_version": 5,
+      "max_version": 8,
+      "evidence": {
+        "version": 5,
+        "minimum_version": 5,
+        "depth": 1,
+        "segment_count": 1,
+        "segments": [
+          "data"
+        ],
+        "resource": "data",
+        "relative_resource": "data",
+        "canonical_resource": "/data",
+        "resource_key": "data",
+        "is_root": false,
+        "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+        "default_marker": "DEFAULT_DENY",
+        "baseline": {
+          "rule_id": "DEFAULT_DENY",
+          "is_default": true,
+          "decision": "deny"
+        },
+        "candidate": {
+          "rule_id": "C-WRITE-DATA",
+          "is_default": false,
+          "decision": "allow"
+        },
+        "baseline_rule_id": "DEFAULT_DENY",
+        "baseline_matched_rule_id": "DEFAULT_DENY",
+        "baseline_is_default": true,
+        "baseline_decision": "deny",
+        "candidate_rule_id": "C-WRITE-DATA",
+        "candidate_matched_rule_id": "C-WRITE-DATA",
+        "candidate_is_default": false,
+        "candidate_decision": "allow"
+      },
+      "causal_intervals": [
+        {
+          "version_range": [
+            5,
+            8
+          ],
+          "start_version": 5,
+          "end_version": 8,
+          "baseline_rule_id": "DEFAULT_DENY",
+          "candidate_rule_id": "C-WRITE-DATA",
+          "evidence": {
+            "version": 5,
+            "minimum_version": 5,
+            "depth": 1,
+            "segment_count": 1,
+            "segments": [
+              "data"
+            ],
+            "resource": "data",
+            "relative_resource": "data",
+            "canonical_resource": "/data",
+            "resource_key": "data",
+            "is_root": false,
+            "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+            "default_marker": "DEFAULT_DENY",
+            "baseline": {
+              "rule_id": "DEFAULT_DENY",
+              "is_default": true,
+              "decision": "deny"
+            },
+            "candidate": {
+              "rule_id": "C-WRITE-DATA",
+              "is_default": false,
+              "decision": "allow"
+            },
+            "baseline_rule_id": "DEFAULT_DENY",
+            "baseline_matched_rule_id": "DEFAULT_DENY",
+            "baseline_is_default": true,
+            "baseline_decision": "deny",
+            "candidate_rule_id": "C-WRITE-DATA",
+            "candidate_matched_rule_id": "C-WRITE-DATA",
+            "candidate_is_default": false,
+            "candidate_decision": "allow"
+          }
+        }
+      ],
+      "baseline_rule_id": "DEFAULT_DENY",
+      "candidate_rule_id": "C-WRITE-DATA",
+      "baseline_is_default": true,
+      "candidate_is_default": false,
+      "baseline_decision": "deny",
+      "candidate_decision": "allow",
+      "resource": "data",
+      "relative_resource": "data",
+      "canonical_resource": "/data",
+      "segments": [
+        "data"
+      ],
+      "depth": 1
+    }
+  ],
+  "rule_pair_intervals": [
+    {
+      "action": "read",
+      "process_category": "interactive",
+      "diff_type": "more_allow",
+      "type": "more_allow",
+      "label_zh": "多允许",
+      "maximal_type_interval": [
+        1,
+        1000000000000
+      ],
+      "version_range": [
+        1,
+        500000
+      ],
+      "start_version": 1,
+      "end_version": 500000,
+      "baseline_rule_id": "DEFAULT_DENY",
+      "candidate_rule_id": "C-MORE-GLOB",
+      "evidence": {
+        "version": 1,
+        "minimum_version": 1,
+        "depth": 4,
+        "segment_count": 4,
+        "segments": [
+          "a",
+          "a",
+          "a",
+          "a"
+        ],
+        "resource": "a/a/a/a",
+        "relative_resource": "a/a/a/a",
+        "canonical_resource": "/a/a/a/a",
+        "resource_key": "a/a/a/a",
+        "is_root": false,
+        "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+        "default_marker": "DEFAULT_DENY",
+        "baseline": {
+          "rule_id": "DEFAULT_DENY",
+          "is_default": true,
+          "decision": "deny"
+        },
+        "candidate": {
+          "rule_id": "C-MORE-GLOB",
+          "is_default": false,
+          "decision": "allow"
+        },
+        "baseline_rule_id": "DEFAULT_DENY",
+        "baseline_matched_rule_id": "DEFAULT_DENY",
+        "baseline_is_default": true,
+        "baseline_decision": "deny",
+        "candidate_rule_id": "C-MORE-GLOB",
+        "candidate_matched_rule_id": "C-MORE-GLOB",
+        "candidate_is_default": false,
+        "candidate_decision": "allow"
+      }
+    },
+    {
+      "action": "read",
+      "process_category": "interactive",
+      "diff_type": "more_allow",
+      "type": "more_allow",
+      "label_zh": "多允许",
+      "maximal_type_interval": [
+        1,
+        1000000000000
+      ],
+      "version_range": [
+        500001,
+        1000000000000
+      ],
+      "start_version": 500001,
+      "end_version": 1000000000000,
+      "baseline_rule_id": "DEFAULT_DENY",
+      "candidate_rule_id": "C-MORE-Q-GLOB",
+      "evidence": {
+        "version": 500001,
+        "minimum_version": 500001,
+        "depth": 4,
+        "segment_count": 4,
+        "segments": [
+          "q",
+          "a",
+          "a",
+          "a"
+        ],
+        "resource": "q/a/a/a",
+        "relative_resource": "q/a/a/a",
+        "canonical_resource": "/q/a/a/a",
+        "resource_key": "q/a/a/a",
+        "is_root": false,
+        "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+        "default_marker": "DEFAULT_DENY",
+        "baseline": {
+          "rule_id": "DEFAULT_DENY",
+          "is_default": true,
+          "decision": "deny"
+        },
+        "candidate": {
+          "rule_id": "C-MORE-Q-GLOB",
+          "is_default": false,
+          "decision": "allow"
+        },
+        "baseline_rule_id": "DEFAULT_DENY",
+        "baseline_matched_rule_id": "DEFAULT_DENY",
+        "baseline_is_default": true,
+        "baseline_decision": "deny",
+        "candidate_rule_id": "C-MORE-Q-GLOB",
+        "candidate_matched_rule_id": "C-MORE-Q-GLOB",
+        "candidate_is_default": false,
+        "candidate_decision": "allow"
+      }
+    },
+    {
+      "action": "read",
+      "process_category": "interactive",
+      "diff_type": "less_allow",
+      "type": "less_allow",
+      "label_zh": "少允许",
+      "maximal_type_interval": [
+        10,
+        20
+      ],
+      "version_range": [
+        10,
+        20
+      ],
+      "start_version": 10,
+      "end_version": 20,
+      "baseline_rule_id": "B-LESS-GLOB",
+      "candidate_rule_id": "C-LESS-DENY",
+      "evidence": {
+        "version": 10,
+        "minimum_version": 10,
+        "depth": 4,
+        "segment_count": 4,
+        "segments": [
+          "b",
+          "a",
+          "a",
+          "a"
+        ],
+        "resource": "b/a/a/a",
+        "relative_resource": "b/a/a/a",
+        "canonical_resource": "/b/a/a/a",
+        "resource_key": "b/a/a/a",
+        "is_root": false,
+        "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+        "default_marker": "DEFAULT_DENY",
+        "baseline": {
+          "rule_id": "B-LESS-GLOB",
+          "is_default": false,
+          "decision": "allow"
+        },
+        "candidate": {
+          "rule_id": "C-LESS-DENY",
+          "is_default": false,
+          "decision": "deny"
+        },
+        "baseline_rule_id": "B-LESS-GLOB",
+        "baseline_matched_rule_id": "B-LESS-GLOB",
+        "baseline_is_default": false,
+        "baseline_decision": "allow",
+        "candidate_rule_id": "C-LESS-DENY",
+        "candidate_matched_rule_id": "C-LESS-DENY",
+        "candidate_is_default": false,
+        "candidate_decision": "deny"
+      }
+    },
+    {
+      "action": "write",
+      "process_category": "service",
+      "diff_type": "less_allow",
+      "type": "less_allow",
+      "label_zh": "少允许",
+      "maximal_type_interval": [
+        3,
+        9
+      ],
+      "version_range": [
+        3,
+        9
+      ],
+      "start_version": 3,
+      "end_version": 9,
+      "baseline_rule_id": "B-WRITE-LOGS",
+      "candidate_rule_id": "DEFAULT_DENY",
+      "evidence": {
+        "version": 3,
+        "minimum_version": 3,
+        "depth": 1,
+        "segment_count": 1,
+        "segments": [
+          "logs"
+        ],
+        "resource": "logs",
+        "relative_resource": "logs",
+        "canonical_resource": "/logs",
+        "resource_key": "logs",
+        "is_root": false,
+        "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+        "default_marker": "DEFAULT_DENY",
+        "baseline": {
+          "rule_id": "B-WRITE-LOGS",
+          "is_default": false,
+          "decision": "allow"
+        },
+        "candidate": {
+          "rule_id": "DEFAULT_DENY",
+          "is_default": true,
+          "decision": "deny"
+        },
+        "baseline_rule_id": "B-WRITE-LOGS",
+        "baseline_matched_rule_id": "B-WRITE-LOGS",
+        "baseline_is_default": false,
+        "baseline_decision": "allow",
+        "candidate_rule_id": "DEFAULT_DENY",
+        "candidate_matched_rule_id": "DEFAULT_DENY",
+        "candidate_is_default": true,
+        "candidate_decision": "deny"
+      }
+    },
+    {
+      "action": "write",
+      "process_category": "service",
+      "diff_type": "more_allow",
+      "type": "more_allow",
+      "label_zh": "多允许",
+      "maximal_type_interval": [
+        5,
+        8
+      ],
+      "version_range": [
+        5,
+        8
+      ],
+      "start_version": 5,
+      "end_version": 8,
+      "baseline_rule_id": "DEFAULT_DENY",
+      "candidate_rule_id": "C-WRITE-DATA",
+      "evidence": {
+        "version": 5,
+        "minimum_version": 5,
+        "depth": 1,
+        "segment_count": 1,
+        "segments": [
+          "data"
+        ],
+        "resource": "data",
+        "relative_resource": "data",
+        "canonical_resource": "/data",
+        "resource_key": "data",
+        "is_root": false,
+        "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+        "default_marker": "DEFAULT_DENY",
+        "baseline": {
+          "rule_id": "DEFAULT_DENY",
+          "is_default": true,
+          "decision": "deny"
+        },
+        "candidate": {
+          "rule_id": "C-WRITE-DATA",
+          "is_default": false,
+          "decision": "allow"
+        },
+        "baseline_rule_id": "DEFAULT_DENY",
+        "baseline_matched_rule_id": "DEFAULT_DENY",
+        "baseline_is_default": true,
+        "baseline_decision": "deny",
+        "candidate_rule_id": "C-WRITE-DATA",
+        "candidate_matched_rule_id": "C-WRITE-DATA",
+        "candidate_is_default": false,
+        "candidate_decision": "allow"
+      }
+    }
+  ],
+  "groups": [
+    {
+      "action": "read",
+      "process_category": "interactive",
+      "interval_count": 2,
+      "intervals": [
+        {
+          "diff_type": "more_allow",
+          "type": "more_allow",
+          "label_zh": "多允许",
+          "version_range": [
+            1,
+            1000000000000
+          ],
+          "start_version": 1,
+          "end_version": 1000000000000,
+          "min_version": 1,
+          "max_version": 1000000000000,
+          "evidence": {
+            "version": 1,
+            "minimum_version": 1,
+            "depth": 4,
+            "segment_count": 4,
+            "segments": [
+              "a",
+              "a",
+              "a",
+              "a"
+            ],
+            "resource": "a/a/a/a",
+            "relative_resource": "a/a/a/a",
+            "canonical_resource": "/a/a/a/a",
+            "resource_key": "a/a/a/a",
+            "is_root": false,
+            "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+            "default_marker": "DEFAULT_DENY",
+            "baseline": {
+              "rule_id": "DEFAULT_DENY",
+              "is_default": true,
+              "decision": "deny"
+            },
+            "candidate": {
+              "rule_id": "C-MORE-GLOB",
+              "is_default": false,
+              "decision": "allow"
+            },
+            "baseline_rule_id": "DEFAULT_DENY",
+            "baseline_matched_rule_id": "DEFAULT_DENY",
+            "baseline_is_default": true,
+            "baseline_decision": "deny",
+            "candidate_rule_id": "C-MORE-GLOB",
+            "candidate_matched_rule_id": "C-MORE-GLOB",
+            "candidate_is_default": false,
+            "candidate_decision": "allow"
+          },
+          "causal_intervals": [
+            {
+              "version_range": [
+                1,
+                500000
+              ],
+              "start_version": 1,
+              "end_version": 500000,
+              "baseline_rule_id": "DEFAULT_DENY",
+              "candidate_rule_id": "C-MORE-GLOB",
+              "evidence": {
+                "version": 1,
+                "minimum_version": 1,
+                "depth": 4,
+                "segment_count": 4,
+                "segments": [
+                  "a",
+                  "a",
+                  "a",
+                  "a"
+                ],
+                "resource": "a/a/a/a",
+                "relative_resource": "a/a/a/a",
+                "canonical_resource": "/a/a/a/a",
+                "resource_key": "a/a/a/a",
+                "is_root": false,
+                "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+                "default_marker": "DEFAULT_DENY",
+                "baseline": {
+                  "rule_id": "DEFAULT_DENY",
+                  "is_default": true,
+                  "decision": "deny"
+                },
+                "candidate": {
+                  "rule_id": "C-MORE-GLOB",
+                  "is_default": false,
+                  "decision": "allow"
+                },
+                "baseline_rule_id": "DEFAULT_DENY",
+                "baseline_matched_rule_id": "DEFAULT_DENY",
+                "baseline_is_default": true,
+                "baseline_decision": "deny",
+                "candidate_rule_id": "C-MORE-GLOB",
+                "candidate_matched_rule_id": "C-MORE-GLOB",
+                "candidate_is_default": false,
+                "candidate_decision": "allow"
+              }
+            },
+            {
+              "version_range": [
+                500001,
+                1000000000000
+              ],
+              "start_version": 500001,
+              "end_version": 1000000000000,
+              "baseline_rule_id": "DEFAULT_DENY",
+              "candidate_rule_id": "C-MORE-Q-GLOB",
+              "evidence": {
+                "version": 500001,
+                "minimum_version": 500001,
+                "depth": 4,
+                "segment_count": 4,
+                "segments": [
+                  "q",
+                  "a",
+                  "a",
+                  "a"
+                ],
+                "resource": "q/a/a/a",
+                "relative_resource": "q/a/a/a",
+                "canonical_resource": "/q/a/a/a",
+                "resource_key": "q/a/a/a",
+                "is_root": false,
+                "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+                "default_marker": "DEFAULT_DENY",
+                "baseline": {
+                  "rule_id": "DEFAULT_DENY",
+                  "is_default": true,
+                  "decision": "deny"
+                },
+                "candidate": {
+                  "rule_id": "C-MORE-Q-GLOB",
+                  "is_default": false,
+                  "decision": "allow"
+                },
+                "baseline_rule_id": "DEFAULT_DENY",
+                "baseline_matched_rule_id": "DEFAULT_DENY",
+                "baseline_is_default": true,
+                "baseline_decision": "deny",
+                "candidate_rule_id": "C-MORE-Q-GLOB",
+                "candidate_matched_rule_id": "C-MORE-Q-GLOB",
+                "candidate_is_default": false,
+                "candidate_decision": "allow"
+              }
+            }
+          ],
+          "baseline_rule_id": "DEFAULT_DENY",
+          "candidate_rule_id": "C-MORE-GLOB",
+          "baseline_is_default": true,
+          "candidate_is_default": false,
+          "baseline_decision": "deny",
+          "candidate_decision": "allow",
+          "resource": "a/a/a/a",
+          "relative_resource": "a/a/a/a",
+          "canonical_resource": "/a/a/a/a",
+          "segments": [
+            "a",
+            "a",
+            "a",
+            "a"
+          ],
+          "depth": 4
+        },
+        {
+          "diff_type": "less_allow",
+          "type": "less_allow",
+          "label_zh": "少允许",
+          "version_range": [
+            10,
+            20
+          ],
+          "start_version": 10,
+          "end_version": 20,
+          "min_version": 10,
+          "max_version": 20,
+          "evidence": {
+            "version": 10,
+            "minimum_version": 10,
+            "depth": 4,
+            "segment_count": 4,
+            "segments": [
+              "b",
+              "a",
+              "a",
+              "a"
+            ],
+            "resource": "b/a/a/a",
+            "relative_resource": "b/a/a/a",
+            "canonical_resource": "/b/a/a/a",
+            "resource_key": "b/a/a/a",
+            "is_root": false,
+            "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+            "default_marker": "DEFAULT_DENY",
+            "baseline": {
+              "rule_id": "B-LESS-GLOB",
+              "is_default": false,
+              "decision": "allow"
+            },
+            "candidate": {
+              "rule_id": "C-LESS-DENY",
+              "is_default": false,
+              "decision": "deny"
+            },
+            "baseline_rule_id": "B-LESS-GLOB",
+            "baseline_matched_rule_id": "B-LESS-GLOB",
+            "baseline_is_default": false,
+            "baseline_decision": "allow",
+            "candidate_rule_id": "C-LESS-DENY",
+            "candidate_matched_rule_id": "C-LESS-DENY",
+            "candidate_is_default": false,
+            "candidate_decision": "deny"
+          },
+          "causal_intervals": [
+            {
+              "version_range": [
+                10,
+                20
+              ],
+              "start_version": 10,
+              "end_version": 20,
+              "baseline_rule_id": "B-LESS-GLOB",
+              "candidate_rule_id": "C-LESS-DENY",
+              "evidence": {
+                "version": 10,
+                "minimum_version": 10,
+                "depth": 4,
+                "segment_count": 4,
+                "segments": [
+                  "b",
+                  "a",
+                  "a",
+                  "a"
+                ],
+                "resource": "b/a/a/a",
+                "relative_resource": "b/a/a/a",
+                "canonical_resource": "/b/a/a/a",
+                "resource_key": "b/a/a/a",
+                "is_root": false,
+                "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+                "default_marker": "DEFAULT_DENY",
+                "baseline": {
+                  "rule_id": "B-LESS-GLOB",
+                  "is_default": false,
+                  "decision": "allow"
+                },
+                "candidate": {
+                  "rule_id": "C-LESS-DENY",
+                  "is_default": false,
+                  "decision": "deny"
+                },
+                "baseline_rule_id": "B-LESS-GLOB",
+                "baseline_matched_rule_id": "B-LESS-GLOB",
+                "baseline_is_default": false,
+                "baseline_decision": "allow",
+                "candidate_rule_id": "C-LESS-DENY",
+                "candidate_matched_rule_id": "C-LESS-DENY",
+                "candidate_is_default": false,
+                "candidate_decision": "deny"
+              }
+            }
+          ],
+          "baseline_rule_id": "B-LESS-GLOB",
+          "candidate_rule_id": "C-LESS-DENY",
+          "baseline_is_default": false,
+          "candidate_is_default": false,
+          "baseline_decision": "allow",
+          "candidate_decision": "deny",
+          "resource": "b/a/a/a",
+          "relative_resource": "b/a/a/a",
+          "canonical_resource": "/b/a/a/a",
+          "segments": [
+            "b",
+            "a",
+            "a",
+            "a"
+          ],
+          "depth": 4
+        }
+      ]
+    },
+    {
+      "action": "read",
+      "process_category": "service",
+      "interval_count": 0,
+      "intervals": []
+    },
+    {
+      "action": "write",
+      "process_category": "interactive",
+      "interval_count": 0,
+      "intervals": []
+    },
+    {
+      "action": "write",
+      "process_category": "service",
+      "interval_count": 2,
+      "intervals": [
+        {
+          "diff_type": "less_allow",
+          "type": "less_allow",
+          "label_zh": "少允许",
+          "version_range": [
+            3,
+            9
+          ],
+          "start_version": 3,
+          "end_version": 9,
+          "min_version": 3,
+          "max_version": 9,
+          "evidence": {
+            "version": 3,
+            "minimum_version": 3,
+            "depth": 1,
+            "segment_count": 1,
+            "segments": [
+              "logs"
+            ],
+            "resource": "logs",
+            "relative_resource": "logs",
+            "canonical_resource": "/logs",
+            "resource_key": "logs",
+            "is_root": false,
+            "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+            "default_marker": "DEFAULT_DENY",
+            "baseline": {
+              "rule_id": "B-WRITE-LOGS",
+              "is_default": false,
+              "decision": "allow"
+            },
+            "candidate": {
+              "rule_id": "DEFAULT_DENY",
+              "is_default": true,
+              "decision": "deny"
+            },
+            "baseline_rule_id": "B-WRITE-LOGS",
+            "baseline_matched_rule_id": "B-WRITE-LOGS",
+            "baseline_is_default": false,
+            "baseline_decision": "allow",
+            "candidate_rule_id": "DEFAULT_DENY",
+            "candidate_matched_rule_id": "DEFAULT_DENY",
+            "candidate_is_default": true,
+            "candidate_decision": "deny"
+          },
+          "causal_intervals": [
+            {
+              "version_range": [
+                3,
+                9
+              ],
+              "start_version": 3,
+              "end_version": 9,
+              "baseline_rule_id": "B-WRITE-LOGS",
+              "candidate_rule_id": "DEFAULT_DENY",
+              "evidence": {
+                "version": 3,
+                "minimum_version": 3,
+                "depth": 1,
+                "segment_count": 1,
+                "segments": [
+                  "logs"
+                ],
+                "resource": "logs",
+                "relative_resource": "logs",
+                "canonical_resource": "/logs",
+                "resource_key": "logs",
+                "is_root": false,
+                "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+                "default_marker": "DEFAULT_DENY",
+                "baseline": {
+                  "rule_id": "B-WRITE-LOGS",
+                  "is_default": false,
+                  "decision": "allow"
+                },
+                "candidate": {
+                  "rule_id": "DEFAULT_DENY",
+                  "is_default": true,
+                  "decision": "deny"
+                },
+                "baseline_rule_id": "B-WRITE-LOGS",
+                "baseline_matched_rule_id": "B-WRITE-LOGS",
+                "baseline_is_default": false,
+                "baseline_decision": "allow",
+                "candidate_rule_id": "DEFAULT_DENY",
+                "candidate_matched_rule_id": "DEFAULT_DENY",
+                "candidate_is_default": true,
+                "candidate_decision": "deny"
+              }
+            }
+          ],
+          "baseline_rule_id": "B-WRITE-LOGS",
+          "candidate_rule_id": "DEFAULT_DENY",
+          "baseline_is_default": false,
+          "candidate_is_default": true,
+          "baseline_decision": "allow",
+          "candidate_decision": "deny",
+          "resource": "logs",
+          "relative_resource": "logs",
+          "canonical_resource": "/logs",
+          "segments": [
+            "logs"
+          ],
+          "depth": 1
+        },
+        {
+          "diff_type": "more_allow",
+          "type": "more_allow",
+          "label_zh": "多允许",
+          "version_range": [
+            5,
+            8
+          ],
+          "start_version": 5,
+          "end_version": 8,
+          "min_version": 5,
+          "max_version": 8,
+          "evidence": {
+            "version": 5,
+            "minimum_version": 5,
+            "depth": 1,
+            "segment_count": 1,
+            "segments": [
+              "data"
+            ],
+            "resource": "data",
+            "relative_resource": "data",
+            "canonical_resource": "/data",
+            "resource_key": "data",
+            "is_root": false,
+            "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+            "default_marker": "DEFAULT_DENY",
+            "baseline": {
+              "rule_id": "DEFAULT_DENY",
+              "is_default": true,
+              "decision": "deny"
+            },
+            "candidate": {
+              "rule_id": "C-WRITE-DATA",
+              "is_default": false,
+              "decision": "allow"
+            },
+            "baseline_rule_id": "DEFAULT_DENY",
+            "baseline_matched_rule_id": "DEFAULT_DENY",
+            "baseline_is_default": true,
+            "baseline_decision": "deny",
+            "candidate_rule_id": "C-WRITE-DATA",
+            "candidate_matched_rule_id": "C-WRITE-DATA",
+            "candidate_is_default": false,
+            "candidate_decision": "allow"
+          },
+          "causal_intervals": [
+            {
+              "version_range": [
+                5,
+                8
+              ],
+              "start_version": 5,
+              "end_version": 8,
+              "baseline_rule_id": "DEFAULT_DENY",
+              "candidate_rule_id": "C-WRITE-DATA",
+              "evidence": {
+                "version": 5,
+                "minimum_version": 5,
+                "depth": 1,
+                "segment_count": 1,
+                "segments": [
+                  "data"
+                ],
+                "resource": "data",
+                "relative_resource": "data",
+                "canonical_resource": "/data",
+                "resource_key": "data",
+                "is_root": false,
+                "lexicographic_order": "Python Unicode order of the slash-joined resource; canonical leading '/' is common to same-depth candidates",
+                "default_marker": "DEFAULT_DENY",
+                "baseline": {
+                  "rule_id": "DEFAULT_DENY",
+                  "is_default": true,
+                  "decision": "deny"
+                },
+                "candidate": {
+                  "rule_id": "C-WRITE-DATA",
+                  "is_default": false,
+                  "decision": "allow"
+                },
+                "baseline_rule_id": "DEFAULT_DENY",
+                "baseline_matched_rule_id": "DEFAULT_DENY",
+                "baseline_is_default": true,
+                "baseline_decision": "deny",
+                "candidate_rule_id": "C-WRITE-DATA",
+                "candidate_matched_rule_id": "C-WRITE-DATA",
+                "candidate_is_default": false,
+                "candidate_decision": "allow"
+              }
+            }
+          ],
+          "baseline_rule_id": "DEFAULT_DENY",
+          "candidate_rule_id": "C-WRITE-DATA",
+          "baseline_is_default": true,
+          "candidate_is_default": false,
+          "baseline_decision": "deny",
+          "candidate_decision": "allow",
+          "resource": "data",
+          "relative_resource": "data",
+          "canonical_resource": "/data",
+          "segments": [
+            "data"
+          ],
+          "depth": 1
+        }
+      ]
+    }
+  ]
+}

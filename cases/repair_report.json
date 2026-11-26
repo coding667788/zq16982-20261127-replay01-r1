@@ -1,0 +1,77 @@
+{
+  "schema": "policyshard.repair.v1",
+  "case_id": "synthetic-repair-001",
+  "feasible": true,
+  "selected_ids": [
+    "R1",
+    "R3"
+  ],
+  "total_cost": 5,
+  "tie_break": "minimum total cost; then lexicographically smallest sorted ID list",
+  "subset_count": 64,
+  "candidate_subset_count": 64,
+  "subsets_checked_for_improvement": 22,
+  "conflicting_subsets_checked": 7,
+  "repaired_rule_count": 1,
+  "repaired_rules": [
+    {
+      "id": "C-API-ALLOW",
+      "priority": 10,
+      "resource": "api/**",
+      "versions": [
+        1,
+        100
+      ],
+      "effect": "allow",
+      "actions": [
+        "read"
+      ],
+      "process_categories": [
+        "service"
+      ]
+    }
+  ],
+  "compliance_summary": {
+    "group_count": 1,
+    "nonempty_group_count": 0,
+    "interval_count": 0,
+    "more_allow": 0,
+    "less_allow": 0
+  },
+  "diff": {
+    "schema": "policyshard.diff.v1",
+    "case_id": "synthetic-repair-001",
+    "version_domain": [
+      1,
+      100
+    ],
+    "alphabet": [
+      "api",
+      "metadata",
+      "public",
+      "secret"
+    ],
+    "default_marker": "DEFAULT_DENY",
+    "default_decision": "deny",
+    "fixed_default_flag": "DEFAULT_DENY",
+    "priority_order": "lower_number_first",
+    "summary": {
+      "group_count": 1,
+      "nonempty_group_count": 0,
+      "interval_count": 0,
+      "more_allow": 0,
+      "less_allow": 0
+    },
+    "intervals": [],
+    "findings": [],
+    "rule_pair_intervals": [],
+    "groups": [
+      {
+        "action": "read",
+        "process_category": "service",
+        "interval_count": 0,
+        "intervals": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "case_id": "synthetic-repair-001",
+  "description": "Four independent fix choices form four equal-cost repairs; sorted IDs choose R1+R3. A cheap hardening option is feasible but not needed, and a broad cheap option is infeasible.",
+  "alphabet": ["api", "metadata", "public", "secret"],
+  "actions": ["read"],
+  "process_categories": ["service"],
+  "version_domain": [1, 100],
+  "priority_order": "lower_number_first",
+  "baseline": {
+    "rules": [
+      {"id": "B-API-ALLOW", "priority": 10, "resource": "api/**", "actions": ["read"], "process_categories": ["service"], "versions": [1, 100], "effect": "allow"}
+    ]
+  },
+  "candidate": {
+    "rules": [
+      {"id": "C-API-BLOCK", "priority": 5, "resource": "api/**", "actions": ["read"], "process_categories": ["service"], "versions": [1, 100], "effect": "deny"},
+      {"id": "C-API-ALLOW", "priority": 10, "resource": "api/**", "actions": ["read"], "process_categories": ["service"], "versions": [1, 100], "effect": "allow"},
+      {"id": "C-PUBLIC-ALLOW", "priority": 20, "resource": "public/**", "actions": ["read"], "process_categories": ["service"], "versions": [1, 100], "effect": "allow"}
+    ]
+  },
+  "replacements": [
+    {
+      "id": "R1",
+      "cost": 2,
+      "op": "remove",
+      "target": "C-PUBLIC-ALLOW",
+      "description": "Remove the over-permissive public shard."
+    },
+    {
+      "id": "R2",
+      "cost": 2,
+      "op": "replace",
+      "target": "C-PUBLIC-ALLOW",
+      "rule": {"id": "C-PUBLIC-DENY", "priority": 20, "resource": "public/**", "actions": ["read"], "process_categories": ["service"], "versions": [1, 100], "effect": "deny"}
+    },
+    {
+      "id": "R3",
+      "cost": 3,
+      "op": "remove",
+      "target": "C-API-BLOCK",
+      "description": "Remove the masking deny; C-API-ALLOW then takes effect."
+    },
+    {
+      "id": "R4",
+      "cost": 3,
+      "op": "replace",
+      "target": "C-API-BLOCK",
+      "rule": {"id": "C-API-FIX", "priority": 5, "resource": "api/**", "actions": ["read"], "process_categories": ["service"], "versions": [1, 100], "effect": "allow"}
+    },
+    {
+      "id": "R5",
+      "cost": 1,
+      "op": "add",
+      "rule": {"id": "C-METADATA-DENY", "priority": 30, "resource": "metadata", "actions": ["read"], "process_categories": ["service"], "versions": [1, 100], "effect": "deny"}
+    },
+    {
+      "id": "R6",
+      "cost": 1,
+      "op": "replace",
+      "target": "C-PUBLIC-ALLOW",
+      "rule": {"id": "C-BROAD-ALLOW", "priority": 1, "resource": "**", "actions": ["read"], "process_categories": ["service"], "versions": [1, 100], "effect": "allow"},
+      "description": "Cheap but invalid: allows every resource."
+    }
+  ]
+}

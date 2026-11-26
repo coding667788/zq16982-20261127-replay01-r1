@@ -1,0 +1,33 @@
+{
+  "case_id": "synthetic-diff-001",
+  "description": "Covers root, one-segment '*', empty '**' suffix, depth-4 differences beyond every 3-segment rule, closed huge endpoints, shadowed rules, and adjacent version causes.",
+  "alphabet": ["a", "b", "data", "deep", "literal", "logs", "q", "rule", "x"],
+  "actions": ["read", "write"],
+  "process_categories": ["interactive", "service"],
+  "version_domain": [1, 1000000000000],
+  "priority_order": "lower_number_first",
+  "baseline": {
+    "rules": [
+      {"id": "COVER-ROOT", "priority": 10, "resource": "", "actions": ["read"], "process_categories": ["interactive"], "versions": [1, 1000000000000], "effect": "allow"},
+      {"id": "COVER-ONE", "priority": 11, "resource": "*", "actions": ["read"], "process_categories": ["interactive"], "versions": [1, 1000000000000], "effect": "allow"},
+      {"id": "COVER-TWO", "priority": 12, "resource": "*/*", "actions": ["read"], "process_categories": ["interactive"], "versions": [1, 1000000000000], "effect": "allow"},
+      {"id": "COVER-THREE", "priority": 13, "resource": "*/*/*", "actions": ["read"], "process_categories": ["interactive"], "versions": [1, 1000000000000], "effect": "allow"},
+      {"id": "B-NEVER-SHADOWED", "priority": 20, "resource": "literal/deep/rule", "actions": ["read"], "process_categories": ["interactive"], "versions": [1, 1000000000000], "effect": "deny"},
+      {"id": "B-LESS-GLOB", "priority": 30, "resource": "b/**", "actions": ["read"], "process_categories": ["interactive"], "versions": [10, 20], "effect": "allow"},
+      {"id": "B-WRITE-LOGS", "priority": 30, "resource": "logs/**", "actions": ["write"], "process_categories": ["service"], "versions": [3, 9], "effect": "allow"}
+    ]
+  },
+  "candidate": {
+    "rules": [
+      {"id": "COVER-ROOT", "priority": 10, "resource": "", "actions": ["read"], "process_categories": ["interactive"], "versions": [1, 1000000000000], "effect": "allow"},
+      {"id": "COVER-ONE", "priority": 11, "resource": "*", "actions": ["read"], "process_categories": ["interactive"], "versions": [1, 1000000000000], "effect": "allow"},
+      {"id": "COVER-TWO", "priority": 12, "resource": "*/*", "actions": ["read"], "process_categories": ["interactive"], "versions": [1, 1000000000000], "effect": "allow"},
+      {"id": "COVER-THREE", "priority": 13, "resource": "*/*/*", "actions": ["read"], "process_categories": ["interactive"], "versions": [1, 1000000000000], "effect": "allow"},
+      {"id": "C-NEVER-SHADOWED", "priority": 20, "resource": "literal/deep/rule", "actions": ["read"], "process_categories": ["interactive"], "versions": [1, 1000000000000], "effect": "allow"},
+      {"id": "C-MORE-GLOB", "priority": 30, "resource": "a/**", "actions": ["read"], "process_categories": ["interactive"], "versions": [1, 500000], "effect": "allow"},
+      {"id": "C-MORE-Q-GLOB", "priority": 31, "resource": "q/**", "actions": ["read"], "process_categories": ["interactive"], "versions": [500001, 1000000000000], "effect": "allow"},
+      {"id": "C-LESS-DENY", "priority": 32, "resource": "b/**", "actions": ["read"], "process_categories": ["interactive"], "versions": [1, 1000000000000], "effect": "deny"},
+      {"id": "C-WRITE-DATA", "priority": 30, "resource": "data/**", "actions": ["write"], "process_categories": ["service"], "versions": [5, 8], "effect": "allow"}
+    ]
+  }
+}
